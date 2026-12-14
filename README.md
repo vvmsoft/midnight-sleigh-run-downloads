@@ -2,7 +2,7 @@
 
 Race the sunrise as Santa on Christmas Eve, 1993. Drive two elk down snowy streets, jump snowmen and toss gifts through glowing windows. Both games are free.
 
-**[Play in your browser](https://midnight-sleigh-run.itihasagames.com/play/)** · [Classic 2D](https://midnight-sleigh-run.itihasagames.com/classic/) · [Controls and camera previews](https://midnight-sleigh-run.itihasagames.com/#guide)
+**[Play in your browser](https://sleigh.itihasagames.com/play/)** · [Classic 2D](https://sleigh.itihasagames.com/classic/) · [Controls and camera previews](https://sleigh.itihasagames.com/#guide)
 
 ## Download for Windows x64
 
@@ -11,4 +11,4 @@ Race the sunrise as Santa on Christmas Eve, 1993. Drive two elk down snowy stree
 
 Extract the entire ZIP first. Leave the executable and its data folder together. See [Releases](https://github.com/vvmsoft/midnight-sleigh-run-downloads/releases/latest) for the game files. The automatically generated source archives only contain this download page.
 
-![Chasing the sleigh into Cedar Hollow](https://midnight-sleigh-run.itihasagames.com/pictures/view2.png)
+![Chasing the sleigh into Cedar Hollow](https://sleigh.itihasagames.com/pictures/view2.png)
